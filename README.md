@@ -18,5 +18,5 @@ I scaffold AI agents the way you'd onboard a new hire: they work in Git, write f
 [ryehowardstone.com](https://ryehowardstone.com/)
 
 ## Projects:
-[AmpliconHunter1](https://ah1.engr.uconn.edu/) · [AmpliconHunter2](https://ah2.engr.uconn.edu/) · [Epstein-data.com](https://epstein-data.com/) · [CaseStack](https://casestack.netlify.app/) · [OrganoidProtocolAtlas](https://organoid-protocol-atlas.onrender.com/)
+[AmpliconHunter1](https://ah1.engr.uconn.edu/) · [AmpliconHunter2](https://ah2.engr.uconn.edu/) · [Epstein-data.com](https://epstein-data.com/) · [CaseStack](https://github.com/rhowardstone/casestack) · [OrganoidProtocolAtlas](https://organoid-protocol-atlas.onrender.com/)
 
